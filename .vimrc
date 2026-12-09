@@ -33,6 +33,7 @@ set hidden
 set gdefault
 set formatoptions=qr1
 set showcmd
+set noswapfile
 
 syntax on
 filetype plugin indent on
